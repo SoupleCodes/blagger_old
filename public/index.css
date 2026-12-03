@@ -1,0 +1,83 @@
+body {
+  font: small/1.2em 'georgia', 'Times New Roman', serif;
+}
+
+table {
+  border-collapse: collapse
+}
+
+p {
+  margin: 0;
+  padding: 4px 0px;
+  font-size: 10pt;
+}
+
+small {
+  color: gray;
+  font: 63% 'georgia', 'Times New Roman', serif;
+}
+
+h1 { 
+  font-size: 130%;
+  color: #7d7d7d;
+  font-weight: normal;
+  margin: 0px 0px 2px 0px;
+}
+
+h2 {
+  font-size: 100%;
+  color: #7d7d7d;
+  font-weight: normal;
+  margin: 0px 0px 2px 0px;
+}
+
+table#nav td a {
+  padding: 5px;
+  color: #CEB057;
+  text-decoration: none;
+}
+table#nav td a:hover {
+  background: #CEB057;
+  color: #FFE8A3;
+}
+table#nav { position: relative }
+#nav img {
+  position: absolute;
+  left: 12px;
+  cursor: pointer
+}
+
+#profile-img {
+  display: block;
+  background: grey;
+  width: 180px;
+  height: auto
+}
+
+.user-photo {
+  width: 60px;
+  max-height: 120px
+}
+.action {
+  background-color: #FFFAEA;
+  border: 1px solid #CEB057;
+  width: 162px;
+  padding: 7px 8px;
+  text-align: center;
+  position: absolute;
+  bottom: -6px;
+}
+.action a {
+  color: #c1a551;
+  text-decoration: none;
+}
+.action:hover {
+  background-color: #CEB057;
+  border: 1px solid #FFFAEA;
+}
+.action:hover a {
+  color: #FFFAEA
+}
+.post {
+  border-bottom: 1px solid #d3d3d3
+}
